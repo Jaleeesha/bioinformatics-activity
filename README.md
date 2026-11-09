@@ -9,3 +9,4 @@ Lab work for the bioinformatics course, written in Python. Each lab has its own 
 | [Lab 03](lab03/README.md) | Genome and codon analysis: codon frequencies from FASTA files, chart | done |
 | [Lab 04](lab04/README.md) | Genome assembly: 20,000 random reads rebuilt into the original genome | done |
 | [Lab 05](lab05/README.md) | Gel electrophoresis simulation and short tandem repeats | done |
+| [Lab 06](lab06/README.md) | Transposable elements: artificial sequence and detection of positions | done |

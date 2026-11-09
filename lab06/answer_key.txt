@@ -1,0 +1,4 @@
+number	start	end	length	inverted_repeat	direct_repeat
+1	37	191	155	GCGGAATCAT	AGTGA
+2	77	176	100	TCTGGCACTA	CACCG
+3	99	150	52	TCGGTCAAAA	GATGC

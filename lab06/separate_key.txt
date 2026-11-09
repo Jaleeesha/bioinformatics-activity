@@ -1,0 +1,5 @@
+number	start	end	length	inverted_repeat	direct_repeat
+1	48	93	46	CGTGGTTAAA	AGGAC
+2	132	171	40	AGCACGAG	CTGCA
+3	182	235	54	ATCACTCCTG	GGTTG
+4	276	322	47	ACATCCTTT	CTTAG
