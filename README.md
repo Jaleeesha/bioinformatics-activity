@@ -11,3 +11,4 @@ Lab work for the bioinformatics course, written in Python. Each lab has its own 
 | [Lab 05](lab05/README.md) | Gel electrophoresis simulation and short tandem repeats | done |
 | [Lab 06](lab06/README.md) | Transposable elements: artificial sequence and detection of positions | done |
 | [Lab 07](lab07/README.md) | Restriction enzymes: cuts, fragments and simulated gel on a circular plasmid | done |
+| [Lab 08](lab08/README.md) | Needleman-Wunsch alignment and DNA patterns (C+G % and information content) | done |
