@@ -42,7 +42,7 @@ IC = (1 / (n-1)) * sum over u of ( 100 * matches(u) / (n-u) )
 | C+G % | 29.27 | 29.27 |
 | Kappa IC | 27.53 | **29.45** (29.43 with PromKappa's rounding) |
 
-**The Kappa IC does not match the assignment value.** I compared my formula with the `IC` function in the published PromKappa source ([Kappa.bas](https://github.com/Gagniuc/PromKappa-3.0-Objective-Digital-Stains-in-VB6/blob/main/Kappa.bas)): it is the same calculation. That function keeps the running total in a whole-number variable, which gives 29.43 for S, still not 27.53. I checked that S is the sequence on the assignment sheet (82 letters, a run of 27 A). I do not know where 27.53 comes from.
+**The Kappa IC does not match the assignment value.** I compared my formula with the `IC` function in the published PromKappa source ([Kappa.bas](https://github.com/Gagniuc/PromKappa-3.0-Objective-Digital-Stains-in-VB6/blob/main/Kappa.bas)): it is the same calculation. That function keeps the running total in a whole-number variable, which gives 29.43 for S, still not 27.53. I checked that S is the sequence on the assignment sheet (82 letters, a run of 27 A).
 
 ## Output
 
