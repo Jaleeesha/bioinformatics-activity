@@ -13,3 +13,4 @@ Lab work for the bioinformatics course, written in Python. Each lab has its own 
 | [Lab 07](lab07/README.md) | Restriction enzymes: cuts, fragments and simulated gel on a circular plasmid | done |
 | [Lab 08](lab08/README.md) | Needleman-Wunsch alignment and DNA patterns (C+G % and information content) | done |
 | [Lab 09](lab09/README.md) | DNA patterns of promoters: C+G % and Kappa Index of Coincidence | done |
+| [Lab 10](lab10/README.md) | Needleman-Wunsch alignment application with matrix and traceback pictures | done |
