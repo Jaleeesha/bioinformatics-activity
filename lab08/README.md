@@ -128,6 +128,8 @@ I checked the algorithm on 500 random pairs of short sequences against an indepe
 
 ## Part 2 - DNA patterns
 
+> **Correction:** this part uses "100 - average self match" as information content. The Kappa Index of Coincidence is the average self match itself. The corrected version is in [Lab 09](../lab09/README.md).
+
 ### What is measured
 
 - **C+G %**: the share of C and G letters.
